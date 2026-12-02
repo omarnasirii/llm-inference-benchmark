@@ -1,0 +1,24 @@
+# Core
+torch>=2.3.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+pyyaml>=6.0.1
+tqdm>=4.66.0
+
+# Inference Engines
+vllm>=0.5.0
+sglang>=0.3.0
+llama-cpp-python>=0.2.0
+exllamav2>=0.1.0
+mlx>=0.1.0
+mlx-lm>=0.1.0
+
+# Speculative Decoding
+# eagle, mtp - would need specific packages
+
+# Evaluation
+scipy>=1.13.0
+
+# Optional: for GPU monitoring
+# nvidia-ml-py3>=7.352.0
